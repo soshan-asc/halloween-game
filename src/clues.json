@@ -1,0 +1,194 @@
+{
+  "clues": [
+    {
+      "id": "a7f3c8e9-4b2d-4a1e-9f8c-3d5e7b9a1c2f",
+      "content": [
+        {
+          "type": "text",
+          "value": "Where the morning brew awakens souls, seek the place where caffeine flows."
+        }
+      ],
+      "order": 1
+    },
+    {
+      "id": "b8e4d9f0-5c3e-4b2f-0g9d-4e6f8c0b2d3g",
+      "content": [
+        {
+          "type": "text",
+          "value": "In the realm of bytes and screens so bright, find the desk where code takes flight."
+        }
+      ],
+      "order": 2
+    },
+    {
+      "id": "c9f5e0g1-6d4f-5c3g-1h0e-5f7g9d1c3e4h",
+      "content": [
+        {
+          "type": "text",
+          "value": "Where paper meets the shredding blade, secrets disappear in the parade."
+        }
+      ],
+      "order": 3
+    },
+    {
+      "id": "d0g6f1h2-7e5g-6d4h-2i1f-6g8h0e2d4f5i",
+      "content": [
+        {
+          "type": "text",
+          "value": "Behind the door where coats do hang, listen for the echo's clang."
+        }
+      ],
+      "order": 4
+    },
+    {
+      "id": "e1h7g2i3-8f6h-7e5i-3j2g-7h9i1f3e5g6j",
+      "content": [
+        {
+          "type": "text",
+          "value": "Where meetings gather round and round, in the center, truth is found."
+        }
+      ],
+      "order": 5
+    },
+    {
+      "id": "f2i8h3j4-9g7i-8f6j-4k3h-8i0j2g4f6h7k",
+      "content": [
+        {
+          "type": "text",
+          "value": "In the corner where plants do grow, beneath the leaves, the next will show."
+        }
+      ],
+      "order": 6
+    },
+    {
+      "id": "g3j9i4k5-0h8j-9g7k-5l4i-9j1k3h5g7i8l",
+      "content": [
+        {
+          "type": "text",
+          "value": "Where water flows from fountain's spout, the next location is about."
+        }
+      ],
+      "order": 7
+    },
+    {
+      "id": "h4k0j5l6-1i9k-0h8l-6m5j-0k2l4i6h8j9m",
+      "content": [
+        {
+          "type": "text",
+          "value": "In the space where silence reigns, between the books and window panes."
+        }
+      ],
+      "order": 8
+    },
+    {
+      "id": "i5l1k6m7-2j0l-1i9m-7n6k-1l3m5j7i9k0n",
+      "content": [
+        {
+          "type": "text",
+          "value": "Where the thermostat controls the air, look behind with utmost care."
+        }
+      ],
+      "order": 9
+    },
+    {
+      "id": "j6m2l7n8-3k1m-2j0n-8o7l-2m4n6k8j0l1o",
+      "content": [
+        {
+          "type": "text",
+          "value": "In the drawer where supplies reside, the treasure map will be your guide."
+        }
+      ],
+      "order": 10
+    },
+    {
+      "id": "k7n3m8o9-4l2n-3k1o-9p8m-3n5o7l9k1m2p",
+      "content": [
+        {
+          "type": "text",
+          "value": "Where emergency lights glow red, above the exit, look ahead."
+        }
+      ],
+      "order": 11
+    },
+    {
+      "id": "l8o4n9p0-5m3o-4l2p-0q9n-4o6p8m0l2n3q",
+      "content": [
+        {
+          "type": "text",
+          "value": "In the realm where printers hum, near the toner, victory comes."
+        }
+      ],
+      "order": 12
+    },
+    {
+      "id": "m9p5o0q1-6n4p-5m3q-1r0o-5p7q9n1m3o4r",
+      "content": [
+        {
+          "type": "text",
+          "value": "Where the whiteboard markers stand in line, the next clue's number is divine."
+        }
+      ],
+      "order": 13
+    },
+    {
+      "id": "n0q6p1r2-7o5q-6n4r-2s1p-6q8r0o2n4p5s",
+      "content": [
+        {
+          "type": "text",
+          "value": "Behind the door that says 'Keep Out', the answer waits without a doubt."
+        }
+      ],
+      "order": 14
+    },
+    {
+      "id": "o1r7q2s3-8p6r-7o5s-3t2q-7r9s1p3o5q6t",
+      "content": [
+        {
+          "type": "text",
+          "value": "Where the calendar marks each day, October's end will show the way."
+        }
+      ],
+      "order": 15
+    },
+    {
+      "id": "p2s8r3t4-9q7s-8p6t-4u3r-8s0t2q4p6r7u",
+      "content": [
+        {
+          "type": "text",
+          "value": "In the place where first impressions start, near the welcome sign, you'll find your part."
+        }
+      ],
+      "order": 16
+    },
+    {
+      "id": "q3t9s4u5-0r8t-9q7u-5v4s-9t1u3r5q7s8v",
+      "content": [
+        {
+          "type": "text",
+          "value": "Where the snacks and treats align, in the cabinet, you shall find."
+        }
+      ],
+      "order": 17
+    },
+    {
+      "id": "r4u0t5v6-1s9u-0r8v-6w5t-0u2v4s6r8t9w",
+      "content": [
+        {
+          "type": "text",
+          "value": "In the space where echoes play, beneath the stairs, the prize holds sway."
+        }
+      ],
+      "order": 18
+    },
+    {
+      "id": "s5v1u6w7-2t0v-1s9w-7x6u-1v3w5t7s9u0x",
+      "content": [
+        {
+          "type": "text",
+          "value": "The final step, the journey's end, where golden treasure awaits, my friend!"
+        }
+      ],
+      "order": 19
+    }
+  ]
+}

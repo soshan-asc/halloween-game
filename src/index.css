@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes float-banana {
+  0%, 100% {
+    transform: translate(0, 0) rotate(-15deg);
+    opacity: 0.3;
+  }
+  25% {
+    transform: translate(150px, -100px) rotate(10deg);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translate(-100px, -150px) rotate(-10deg);
+    opacity: 0.25;
+  }
+  75% {
+    transform: translate(120px, 80px) rotate(15deg);
+    opacity: 0.2;
+  }
+}
+
+@keyframes float-banana-2 {
+  0%, 100% {
+    transform: translate(0, 0) rotate(15deg);
+    opacity: 0.25;
+  }
+  25% {
+    transform: translate(-120px, 100px) rotate(-10deg);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translate(130px, 120px) rotate(10deg);
+    opacity: 0.3;
+  }
+  75% {
+    transform: translate(-80px, -100px) rotate(-15deg);
+    opacity: 0.2;
+  }
+}
+
+@keyframes float-banana-3 {
+  0%, 100% {
+    transform: translate(0, 0) rotate(0deg);
+    opacity: 0.2;
+  }
+  25% {
+    transform: translate(100px, 100px) rotate(-15deg);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate(-150px, 80px) rotate(15deg);
+    opacity: 0.3;
+  }
+  75% {
+    transform: translate(80px, -120px) rotate(-10deg);
+    opacity: 0.2;
+  }
+}
+
+.animate-float-banana {
+  animation: float-banana 15s ease-in-out infinite;
+}
+
+.animate-float-banana-2 {
+  animation: float-banana-2 18s ease-in-out infinite;
+}
+
+.animate-float-banana-3 {
+  animation: float-banana-3 20s ease-in-out infinite;
+}
